@@ -31,15 +31,15 @@
 
 ## 3. Individual contributions and actual effort
 
-Confirm the roster before filling this table; the owner may overlap with a member entry. Add or remove rows to avoid double counting.
+The rows identify the repository owner and four invited GitHub accounts. Confirm display names and actual participation before completing the statement; invitation alone does not establish participation.
 
 | Person / member ID | Specific personal contribution | Evidence | Actual hours, if required | Contribution confirmed by member |
 | --- | --- | --- | --- | --- |
-| Owner / coordinator | To be completed | To be linked | Not recorded | Pending |
-| Member 01 | To be completed | To be linked | Not recorded | Pending |
-| Member 02 | To be completed | To be linked | Not recorded | Pending |
-| Member 03 | To be completed | To be linked | Not recorded | Pending |
-| Member 04 | To be completed | To be linked | Not recorded | Pending |
+| @STERILITZIA02 | To be completed | To be linked | Not recorded | Pending |
+| @ares608 | To be completed | To be linked | Not recorded | Pending |
+| @mdayu2011 | To be completed | To be linked | Not recorded | Pending |
+| @ElvisZong | To be completed | To be linked | Not recorded | Pending |
+| @ShunxinzhuLi | To be completed | To be linked | Not recorded | Pending |
 
 If detailed time records are required:
 
@@ -58,31 +58,31 @@ If detailed time records are required:
 
 Each confirmed member should add their own short reflection. State the learning, the evidence or experience behind it, and how it will affect future work.
 
-### Owner / coordinator
+### @STERILITZIA02
 
 - What I learned:
 - What worked or did not work, and why:
 - What I will change next week:
 
-### Member 01
+### @ares608
 
 - What I learned:
 - What worked or did not work, and why:
 - What I will change next week:
 
-### Member 02
+### @mdayu2011
 
 - What I learned:
 - What worked or did not work, and why:
 - What I will change next week:
 
-### Member 03
+### @ElvisZong
 
 - What I learned:
 - What worked or did not work, and why:
 - What I will change next week:
 
-### Member 04
+### @ShunxinzhuLi
 
 - What I learned:
 - What worked or did not work, and why:
