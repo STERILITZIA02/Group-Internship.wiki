@@ -1,0 +1,1 @@
+10-week internship group challenge · All rights reserved · Templates remain drafts until completed and reviewed. Official course requirements take precedence. [Repository](https://github.com/STERILITZIA02/Group-Internship)
