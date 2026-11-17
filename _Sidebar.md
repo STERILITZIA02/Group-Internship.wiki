@@ -1,5 +1,7 @@
 ## Course Wiki
 
+- [Sprint board](https://github.com/users/STERILITZIA02/projects/2)
+
 - [Home](https://github.com/STERILITZIA02/Group-Internship/wiki/Home)
 - [Project Description](https://github.com/STERILITZIA02/Group-Internship/wiki/Project-Description)
 - [Team](https://github.com/STERILITZIA02/Group-Internship/wiki/Team)

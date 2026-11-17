@@ -6,6 +6,8 @@ The five team members are listed on the Team page. Junan Yu is the PM. The contr
 
 ## Start here
 
+[Sprint board](https://github.com/users/STERILITZIA02/projects/2) · [Sprint / agent workflow](https://github.com/STERILITZIA02/Group-Internship/blob/main/docs/sprint-workflow.md) · [Setup readiness](https://github.com/STERILITZIA02/Group-Internship/blob/main/docs/sprint-readiness.md)
+
 | Page | Purpose |
 | --- | --- |
 | [Project Description](https://github.com/STERILITZIA02/Group-Internship/wiki/Project-Description) | Problem, stakeholders, objectives, scope, and expected outcomes |
