@@ -1,5 +1,7 @@
 # Decision and Risk Log
 
+Use [Contract section 7](https://github.com/STERILITZIA02/Group-Internship/wiki/Contract#7-problems-and-crisis-management) for absence, missed commitments, delays, or technical blockers. Record the agreed action here when a problem changes the plan.
+
 ## Decisions
 
 | ID / date | Question | Options and evidence | Decision and rationale | Owner / agreement | Follow-up |

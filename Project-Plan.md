@@ -5,7 +5,7 @@ A provisional sequence only. Dates and technical commitments await the project b
 | Week | Suggested focus | Intended evidence | Statement |
 | --- | --- | --- | --- |
 | 01 | Understand the challenge and form the team | Brief, roles, backlog | [Week 01](https://github.com/STERILITZIA02/Group-Internship/wiki/Week-01-Work-Statement) |
-| 02 | Explore options and reduce risks | Research and feasibility evidence | [Week 02](https://github.com/STERILITZIA02/Group-Internship/wiki/Week-02-Work-Statement) |
+| 02 | Discuss and sign the team contract; explore project options | Signed PDF due 24 November 2026 at noon; research and feasibility evidence | [Week 02](https://github.com/STERILITZIA02/Group-Internship/wiki/Week-02-Work-Statement) |
 | 03 | Build the first end-to-end slice | Runnable baseline and setup notes | [Week 03](https://github.com/STERILITZIA02/Group-Internship/wiki/Week-03-Work-Statement) |
 | 04 | Develop a core capability | Demo against agreed criteria | [Week 04](https://github.com/STERILITZIA02/Group-Internship/wiki/Week-04-Work-Statement) |
 | 05 | Review at the midpoint | Midpoint demo, feedback, revised scope | [Week 05](https://github.com/STERILITZIA02/Group-Internship/wiki/Week-05-Work-Statement) |

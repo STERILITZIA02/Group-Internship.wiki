@@ -3,6 +3,7 @@
 - [Home](https://github.com/STERILITZIA02/Group-Internship/wiki/Home)
 - [Project Description](https://github.com/STERILITZIA02/Group-Internship/wiki/Project-Description)
 - [Team](https://github.com/STERILITZIA02/Group-Internship/wiki/Team)
+- [Contract and PDF](https://github.com/STERILITZIA02/Group-Internship/wiki/Contract)
 - [Course Requirements](https://github.com/STERILITZIA02/Group-Internship/wiki/Course-Requirements)
 - [Project Plan](https://github.com/STERILITZIA02/Group-Internship/wiki/Project-Plan)
 

@@ -2,7 +2,7 @@
 
 A 10-week internship group challenge. This Wiki collects project information, weekly work statements, and evidence for course assessment.
 
-> **Draft framework:** the challenge brief, course code, official rubric, calendar dates, and confirmed team identities have not yet been provided. No weekly work or hours are claimed by these templates.
+The five team members are listed on the Team page. Junan Yu is the PM. The contract draft is ready for discussion and signature; the project brief, course code, full rubric, and project dates are still to be added. Weekly statements are blank templates.
 
 ## Start here
 
@@ -10,6 +10,7 @@ A 10-week internship group challenge. This Wiki collects project information, we
 | --- | --- |
 | [Project Description](https://github.com/STERILITZIA02/Group-Internship/wiki/Project-Description) | Problem, stakeholders, objectives, scope, and expected outcomes |
 | [Team](https://github.com/STERILITZIA02/Group-Internship/wiki/Team) | Confirmed identities, roles, and working agreement |
+| [Contract](https://github.com/STERILITZIA02/Group-Internship/wiki/Contract) | Team agreement, task commitments, crisis management, and printable PDF |
 | [Course Requirements](https://github.com/STERILITZIA02/Group-Internship/wiki/Course-Requirements) | Official requirements, deadlines, and assessment mapping |
 | [Project Plan](https://github.com/STERILITZIA02/Group-Internship/wiki/Project-Plan) | Provisional 10-week sequence and milestones |
 | [Weekly Work Statements](https://github.com/STERILITZIA02/Group-Internship/wiki/Weekly-Work-Statements) | Week 01–10 statements, individual contributions, and review status |
