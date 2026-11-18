@@ -1,6 +1,6 @@
 # Team Contract
 
-[Download the A4 PDF](https://github.com/STERILITZIA02/Group-Internship/raw/refs/heads/main/output/pdf/team-contract.pdf) | [Editable source](https://github.com/STERILITZIA02/Group-Internship/blob/main/docs/team-contract.md)
+[Download the A4 PDF](https://raw.githubusercontent.com/STERILITZIA02/Group-Internship/9b3388da8a0102fb1c725320a5966310895b9c92/output/pdf/team-contract.pdf) | [Source for this edition](https://github.com/STERILITZIA02/Group-Internship/blob/9b3388da8a0102fb1c725320a5966310895b9c92/docs/team-contract.md)
 
 Print the PDF on A4 at actual size. Page 4 has a separate signature and date space for each member.
 
@@ -10,7 +10,8 @@ University of Auckland | 10-week internship group challenge
 
 | Project details | Entry |
 | --- | --- |
-| Team / project name | ________________________________________ |
+| Team name | luxluane |
+| Project name | ________________________________________ |
 | Course code | ________________________________________ |
 | Project dates | ________________________________________ |
 | Team communication channel | ________________________________________ |

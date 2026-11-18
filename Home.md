@@ -1,4 +1,9 @@
-# Group Internship — Course Wiki
+# luxluane | Course Wiki
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/STERILITZIA02/Group-Internship/9b3388da8a0102fb1c725320a5966310895b9c92/assets/brand/luxluane-dark-bg.png">
+  <img src="https://raw.githubusercontent.com/STERILITZIA02/Group-Internship/9b3388da8a0102fb1c725320a5966310895b9c92/assets/brand/luxluane-light-bg.png" width="160" alt="luxluane">
+</picture>
 
 A 10-week internship group challenge. This Wiki collects project information, weekly work statements, and evidence for course assessment.
 

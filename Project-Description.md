@@ -6,6 +6,7 @@
 
 | Field | Value |
 | --- | --- |
+| Team name | luxluane |
 | Working title | Group Internship |
 | Course / programme / semester | To be confirmed |
 | Challenge / sponsor | To be confirmed |
