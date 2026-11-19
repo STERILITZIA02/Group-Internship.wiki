@@ -1,5 +1,9 @@
 # Junan Yu · Daily stand-up
 
+## Week 1
+
 | Date | What did I do yesterday? | What will I do today? | What’s blocking my progress? |
 | --- | --- | --- | --- |
-| | | | |
+| Day 3 | I compared OpenLandscape3D’s planting layouts, Realtime Landscaping Architect’s tree growth and shadows, and Spline’s shared editing and MCP tools. I wrote up a Vue and Three.js editor with a shared scene model and one backend for browser and agent edits. I revised the [five-sprint plan](https://github.com/STERILITZIA02/Group-Internship/wiki/Sprint-Plan) so Sprint 1 ends with a prototype and architecture walkthrough, and Sprint 2 delivers sign-in, saving and cross-device reopening. | Sketch the tree-selection and property panels for phone, tablet and desktop. Walk through moving one tree from the table to the fence, then mark which fields change in the sample save file. | — |
+| Day 2 | I prepared six 3D views for the kitchen and garden pitch. The kitchen sequence shows how narrowing the island changes clearance with the dishwasher open. The garden sequence holds the camera and time fixed so the audience can compare shade at the table and the route through the gate. I organised the team contract, weekly work statements and evidence links in the Wiki. [Scene studies](https://github.com/STERILITZIA02/Demo-3d) | Review how existing tools handle tree placement, time of day and collaboration. Use those findings to choose the editor’s rendering and storage approach and define what the team will show at each sprint review. | — |
+| Day 1 | — | Build the pitch around two decisions a household can see on screen: whether to give up kitchen storage for a wider aisle, and where to plant a tree so it shades dinner seats while the strawberries still get sun. Plan the comparison shots and set up the Wiki pages for the team agreement and individual work records. | — |
