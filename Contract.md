@@ -1,6 +1,6 @@
 # Team Contract
 
-[Print A4 PDF](https://raw.githubusercontent.com/STERILITZIA02/Group-Internship/e4b48a082199d3fbe60678a88097dab40213b65c/output/pdf/team-contract.pdf) · [English source](https://github.com/STERILITZIA02/Group-Internship/blob/e4b48a082199d3fbe60678a88097dab40213b65c/docs/team-contract.md)
+[Print A4 PDF](https://raw.githubusercontent.com/STERILITZIA02/Group-Internship/111d5964d7cd0564e097de6fe0dd1c4b9450ad16/output/pdf/team-contract.pdf) · [English source](https://github.com/STERILITZIA02/Group-Internship/blob/111d5964d7cd0564e097de6fe0dd1c4b9450ad16/docs/team-contract.md)
 
 **luxluane · Landscape and Garden Planning**
 
