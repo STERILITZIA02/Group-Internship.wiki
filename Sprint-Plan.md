@@ -13,6 +13,8 @@
 
 ## Sprint schedule
 
+[Sprint meeting notes](https://github.com/STERILITZIA02/Group-Internship/wiki/Meeting-Log#sprint-meetings)
+
 Each member can add a backlog item beside their name or link an existing issue. Use another row for a second item.
 
 ### Sprint 1 · Product design and project architecture (weeks 1–2)
