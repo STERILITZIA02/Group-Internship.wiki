@@ -1,57 +1,11 @@
-# Project Description
+# Landscape and Garden Planning
 
-The team selected Topic 9, Landscape and Garden Planning, on 19 November 2026. The [Sprint Plan](Sprint-Plan) records the features pitched and how the team proposes to check them.
+Auckland households can use the planner to try out planting spots before they dig. A young tree fits beside the table or the fence. Once its canopy spreads, one spot may shade the strawberries and the other may leave too little room to push a bin through the gate.
 
-## Project identity
+## Two households
 
-| Field | Value |
-| --- | --- |
-| Team name | luxluane |
-| Working title | Landscape and Garden Planning |
-| Course / programme / semester | To be confirmed |
-| Challenge / sponsor | To be confirmed |
-| Duration and dates | 10 weeks; dates to be confirmed |
-| Supervisor / mentor | To be confirmed |
-| Team | [Team directory](https://github.com/STERILITZIA02/Group-Internship/wiki/Team) |
-| Current phase | Sprint planning and technology research |
+Maya wants shade over the dinner table while her daughter wants sun on the strawberry bed. They need to see where the same tree will cast its shadow in each spot.
 
-## Executive description
+Peter waters a different garden. On his way back to the tap, the hose catches on a step. He wants to trace that route with his daughter before they move the reel.
 
-The team is building a scaled garden planner for Auckland households. It will let them compare planting spots, see where a mature tree would cast shade, check the route to the tap or bin gate, and save their choice with its next care task.
-
-## Problem and context
-
-- Current situation and evidence:
-- Stakeholders and target users:
-- Why this challenge matters:
-- Existing approaches and their limitations:
-
-## Objectives and success criteria
-
-| Objective | Measurable success criterion | Verification method | Owner |
-| --- | --- | --- | --- |
-| To be confirmed | To be confirmed | To be confirmed | To be assigned |
-
-## Scope
-
-| In scope | Out of scope | Assumptions / dependencies |
-| --- | --- | --- |
-| [Topic 9 pitch features](Sprint-Plan#features-we-committed-to) | Kitchen design and bird observation belong to the other pitches | The tech stack and sprint dates are open |
-
-## Proposed solution and approach
-
-- Main capabilities or outputs:
-- Research / design / implementation approach:
-- Candidate technology and reasons:
-- Data sources, integrations, hosting, and access:
-- Constraints: time, budget, accessibility, privacy, and permitted resources:
-
-## Expected deliverables
-
-Link agreed outputs to [Deliverables and Evidence](https://github.com/STERILITZIA02/Group-Internship/wiki/Deliverables-and-Evidence) and the official [Course Requirements](https://github.com/STERILITZIA02/Group-Internship/wiki/Course-Requirements).
-
-## Approval and changes
-
-| Version / date | Change | Agreed by | Evidence |
-| --- | --- | --- | --- |
-| Draft | Initial framework; project scope not yet approved | Pending | Pending |
+[Features and acceptance checks](https://github.com/STERILITZIA02/Group-Internship/wiki/Sprint-Plan#features-we-committed-to) · [Garden models](https://github.com/STERILITZIA02/Group-Internship/wiki/Deliverables-and-Evidence)
