@@ -13,17 +13,37 @@
 
 ## Sprint schedule
 
-### Sprint 1 · Foundations and conventions (weeks 1–2)
+Each member can add a backlog item beside their name or link an existing issue. Use another row for a second item.
 
-Build a runnable garden scene. Agree on coordinates, units, north, plant IDs and the save format. Choose the language, stack, database and tools. Define the create, save and load interfaces. Implement sign-in, sign-out and account-based loading in the development environment. Establish editor and property-panel templates, shared components, branching, PR review, version tags and release steps.
+### Sprint 1 · Product design and project architecture (weeks 1–2)
 
-**Acceptance.** A teammate follows the README from a clean checkout, signs in, moves and saves a tree, then signs in again. Its ID and position are preserved. A change submitted through the agreed PR workflow builds and passes the automated checks.
+Design the journey from opening a sample yard to choosing a tree position and scheduling its first care task. Sketch the editor and property panel for desktop, tablet and phone. In a clickable prototype, show how someone selects a tree, moves it, enters a precise position and compares two sites without losing the view.
+
+Map the boundaries between the editor, 3D view, scene model and backend. Choose the stack and sketch how a signed-in user or agent reads and saves a deck. Use one sample tree to agree on units, north, IDs and the save format.
+
+**Acceptance.** A teammate walks through both tree positions in the prototype and explains their choice. Another teammate uses the architecture sketch and a sample deck to trace the edit from the screen to storage. Record the decisions and any open questions in the Sprint 2 backlog.
+
+| Backlog items | Priority | Who | Status | Additional detail |
+| --- | --- | --- | --- | --- |
+| | | Junan Yu | | |
+| | | Yingnan Li | | |
+| | | Yi Zong | | |
+| | | Shunxinzhu Li | | |
+| | | Lingyu Meng | | |
 
 ### Sprint 2 · User-testable MVP (weeks 3–4)
 
-Deploy the app and backend with a hosted database on AWS or another provider chosen by the team. Users can register, sign in, create and name a workspace, and reopen it from their workspace list. From a sample yard, they can inspect a plant, compare shade and access at two sites, save their choice and reason, and add the first care task.
+Build the editor from the reviewed prototype and deploy the app and backend with the selected hosted database. Users can register, sign in, create and name a workspace, and reopen it from their workspace list. From a sample yard, they can inspect a plant, compare shade and access at two sites, save their choice and reason, and add the first care task.
 
-**Acceptance.** A first-time user completes that workflow on a phone or tablet and explains what influenced the choice. On a second device, the same account can reopen the workspace, edit it and save again. A second account can access only its own workspaces.
+**Acceptance.** A first-time user completes that workflow on a phone or tablet and explains what influenced the choice. After signing out, they can sign in on a second device, reopen the workspace, edit it and save again. A second account can access only its own workspaces. An authorised MCP client edits the sample tree through the same service and reads back the saved change.
+
+| Backlog items | Priority | Who | Status | Additional detail |
+| --- | --- | --- | --- | --- |
+| | | Junan Yu | | |
+| | | Yingnan Li | | |
+| | | Yi Zong | | |
+| | | Shunxinzhu Li | | |
+| | | Lingyu Meng | | |
 
 ### Sprint 3 · Feature expansion and feedback (weeks 5–6)
 
@@ -31,17 +51,41 @@ Deliver the remaining commitments with clear implementation paths and the suppor
 
 **Acceptance.** Users complete several connected tasks, save and reopen their work with consistent results. A tester or teammate verifies each quick fix. Each challenge carried into Sprint 4 has a use case, evidence and a way to judge improvement.
 
+| Backlog items | Priority | Who | Status | Additional detail |
+| --- | --- | --- | --- | --- |
+| | | Junan Yu | | |
+| | | Yingnan Li | | |
+| | | Yi Zong | | |
+| | | Shunxinzhu Li | | |
+| | | Lingyu Meng | | |
+
 ### Sprint 4 · Distinctive capability and technical challenges (weeks 7–8)
 
 Select a distinctive capability that helps users make a better garden decision or removes a difficult step. Use the feedback collected in Sprint 3 to choose the direction. Prototype the most uncertain part before integrating it into the workspace. Evaluate algorithms, machine learning or AI where the task calls for inference, prediction or optimisation.
 
 **Acceptance.** A user tries the capability in their own plan and explains which decision changed or which step became easier. Revisit the original challenge scenarios and record the results against their acceptance checks.
 
+| Backlog items | Priority | Who | Status | Additional detail |
+| --- | --- | --- | --- | --- |
+| | | Junan Yu | | |
+| | | Yingnan Li | | |
+| | | Yi Zong | | |
+| | | Shunxinzhu Li | | |
+| | | Lingyu Meng | | |
+
 ### Sprint 5 · Polish, release and handover (weeks 9–10)
 
 Refine the frontend layout, touch interactions and feedback states through usability testing. Debug the full workflow, fix functional defects and performance bottlenecks, and run regression checks. Tag the final release and prepare the sample yard, run instructions, verification record and presentation materials.
 
 **Acceptance.** On the target phone and tablet, complete registration, editing, comparison, saving, cross-device reopening and plant care on the release version. Retest the recorded defects and performance issues. A teammate unfamiliar with the module starts the tagged release from the README and demonstrates it independently.
+
+| Backlog items | Priority | Who | Status | Additional detail |
+| --- | --- | --- | --- | --- |
+| | | Junan Yu | | |
+| | | Yingnan Li | | |
+| | | Yi Zong | | |
+| | | Shunxinzhu Li | | |
+| | | Lingyu Meng | | |
 
 ## Technology shortlist
 
