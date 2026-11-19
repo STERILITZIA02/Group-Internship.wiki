@@ -6,6 +6,9 @@
 | --- | --- |
 | Scaled 3D yard editor | Set north and scale. Place plants and fixtures on a phone or tablet. Drag a tree, save the yard and reopen it with every object in place. |
 | Growth and shade | Switch between planting size and mature canopy. At the same Auckland date, local time and viewpoint, move the tree and compare the shadow on the dinner table and strawberry bed. |
+| Terrain editing | Grade a slope and level a bed. Save and reopen the yard on a second device. Spot heights match the edit and plants still meet the ground. |
+| Environmental overlays | Switch between sunlight, water sources, estimated soil moisture and wind speed on the same yard. Inspect a value to see its source and units, or select a water source to see its location. |
+| Heavy-rain risk assessment | Open a yard with a hollow and compare it with a version graded to drain downhill. Keep the rain scenario and camera fixed. Identify where water could collect in each layout and save the preferred grading plan with a reason. |
 | Plant selection | Compare a sunny site with a shaded one. Show which plant traits explain the match and link the relevant NZ safety and biosecurity records. Leave unverified traits unknown. |
 | Planting-site comparison | Compare two layouts for bin clearance, hose length, planting cost and upkeep. Show the assumptions behind the estimates. |
 | Ongoing care | Open a saved tree, check its planting date and forecast, set a reminder, complete a soil-moisture check and find the entry in its history. |
@@ -22,6 +25,8 @@ Each member can add a backlog item beside their name or link an existing issue. 
 Design the journey from opening a sample yard to choosing a tree position and scheduling its first care task. Sketch the editor and property panel for desktop, tablet and phone. In a clickable prototype, show how someone selects a tree, moves it, enters a precise position and compares two sites without losing the view.
 
 Map the boundaries between the editor, 3D view, scene model and backend. Choose the stack and sketch how a signed-in user or agent reads and saves a deck. Use one sample tree to agree on units, north, IDs and the save format.
+
+Sketch the controls for grading a bed and switching layers. Use two terrain profiles to show what a designer would compare after heavy rain.
 
 **Acceptance.** A teammate walks through both tree positions in the prototype and explains their choice. Another teammate uses the architecture sketch and a sample deck to trace the edit from the screen to storage. Record the decisions and any open questions in the Sprint 2 backlog.
 
@@ -49,7 +54,7 @@ Build the editor from the reviewed prototype and deploy the app and backend with
 
 ### Sprint 3 · Feature expansion and feedback (weeks 5–6)
 
-Deliver the remaining commitments with clear implementation paths and the supporting interactions that let people complete related tasks in one workspace. Invite users to try each increment. Record their intended outcome and where they got stuck. Fix and retest straightforward problems during the sprint. Route feedback that needs research, algorithm validation or substantial interaction changes to Sprint 4.
+Deliver the remaining planting and care tools. Run the terrain, overlay and heavy-rain checks above on one saved yard. Ask the tester which grading plan they would choose and what influenced their choice. Fix and retest straightforward problems this sprint. Take feedback that needs research, algorithm validation or a change to the interaction design into Sprint 4.
 
 **Acceptance.** Users complete several connected tasks, save and reopen their work with consistent results. A tester or teammate verifies each quick fix. Each challenge carried into Sprint 4 has a use case, evidence and a way to judge improvement.
 
