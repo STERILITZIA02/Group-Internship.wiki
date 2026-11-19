@@ -1,23 +1,23 @@
 # Project Description
 
-**Status:** awaiting the project brief. Replace each “To be confirmed” entry with an agreed statement supported by the brief.
+The team selected Topic 9, Landscape and Garden Planning, on 19 November 2026. The [Sprint Plan](Sprint-Plan) records the features pitched and how the team proposes to check them.
 
 ## Project identity
 
 | Field | Value |
 | --- | --- |
 | Team name | luxluane |
-| Working title | Group Internship |
+| Working title | Landscape and Garden Planning |
 | Course / programme / semester | To be confirmed |
 | Challenge / sponsor | To be confirmed |
 | Duration and dates | 10 weeks; dates to be confirmed |
 | Supervisor / mentor | To be confirmed |
 | Team | [Team directory](https://github.com/STERILITZIA02/Group-Internship/wiki/Team) |
-| Current phase | Repository and documentation setup |
+| Current phase | Sprint planning and technology research |
 
 ## Executive description
 
-To be written after the challenge is confirmed. Describe the problem, who experiences it, the proposed response, and the intended benefit.
+The team is building a scaled garden planner for Auckland households. It will let them compare planting spots, see where a mature tree would cast shade, check the route to the tap or bin gate, and save their choice with its next care task.
 
 ## Problem and context
 
@@ -36,7 +36,7 @@ To be written after the challenge is confirmed. Describe the problem, who experi
 
 | In scope | Out of scope | Assumptions / dependencies |
 | --- | --- | --- |
-| To be confirmed | To be confirmed | To be confirmed |
+| [Topic 9 pitch features](Sprint-Plan#features-we-committed-to) | Kitchen design and bird observation belong to the other pitches | The tech stack and sprint dates are open |
 
 ## Proposed solution and approach
 

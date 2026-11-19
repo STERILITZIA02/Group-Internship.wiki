@@ -7,7 +7,9 @@
 
 A 10-week internship group challenge. This Wiki collects project information, weekly work statements, and evidence for course assessment.
 
-The five team members are listed on the Team page. Junan Yu is the PM. The contract draft is ready for discussion and signature; the project brief, course code, full rubric, and project dates are still to be added. Weekly statements are blank templates.
+luxluane selected Topic 9, Landscape and Garden Planning. Junan Yu is the PM. The Sprint Plan lists the features the team pitched, the proposed weekly demos and the tools under consideration.
+
+The Team page lists all five members. The contract draft is ready for discussion and signature. The formal brief, course details, full rubric and project dates are pending. Weekly statements are blank templates.
 
 ## Start here
 
@@ -20,6 +22,7 @@ The five team members are listed on the Team page. Junan Yu is the PM. The contr
 | [Contract](https://github.com/STERILITZIA02/Group-Internship/wiki/Contract) | Team agreement, task commitments, crisis management, and printable PDF |
 | [Course Requirements](https://github.com/STERILITZIA02/Group-Internship/wiki/Course-Requirements) | Official requirements, deadlines, and assessment mapping |
 | [Project Plan](https://github.com/STERILITZIA02/Group-Internship/wiki/Project-Plan) | Provisional 10-week sequence and milestones |
+| [Sprint Plan](https://github.com/STERILITZIA02/Group-Internship/wiki/Sprint-Plan) | Topic 9 features, weekly demos and technology shortlist |
 | [Weekly Work Statements](https://github.com/STERILITZIA02/Group-Internship/wiki/Weekly-Work-Statements) | Week 01–10 statements, individual contributions, and review status |
 | [Individual Work Statement Template](https://github.com/STERILITZIA02/Group-Internship/wiki/Individual-Work-Statement-Template) | Separate personal statement when required by the course |
 | [Meeting Log](https://github.com/STERILITZIA02/Group-Internship/wiki/Meeting-Log) | Discussion, decisions, attendance, and actions |

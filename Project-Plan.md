@@ -1,6 +1,6 @@
 # Project Plan
 
-A provisional sequence only. Dates and technical commitments await the project brief.
+The [Sprint Plan](Sprint-Plan) sets out the proposed weekly demos for Topic 9, Landscape and Garden Planning. This page tracks the 10-week course milestones and statements. Sprint dates and implementation owners are still open.
 
 | Week | Suggested focus | Intended evidence | Statement |
 | --- | --- | --- | --- |
