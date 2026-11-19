@@ -8,6 +8,7 @@
 
 ## Team records
 
+- [Daily stand-ups](https://github.com/STERILITZIA02/Group-Internship/wiki/Daily-Stand-ups)
 - [Weekly work statements](https://github.com/STERILITZIA02/Group-Internship/wiki/Weekly-Work-Statements)
 - [Meeting log](https://github.com/STERILITZIA02/Group-Internship/wiki/Meeting-Log)
 - [Decisions and blockers](https://github.com/STERILITZIA02/Group-Internship/wiki/Decision-and-Risk-Log)
