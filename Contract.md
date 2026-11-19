@@ -6,7 +6,6 @@
 
 19 November 2026
 
-this is a test
 ## 1. Team and purpose
 
 We are building a garden planner for phones and tablets. A household can compare two planting spots, save its choice and return to the same tree when it needs care. Our [Sprint Plan](https://github.com/STERILITZIA02/Group-Internship/wiki/Sprint-Plan) sets out the features and acceptance checks.
