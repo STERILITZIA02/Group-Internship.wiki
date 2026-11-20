@@ -8,21 +8,23 @@
 
 Our goal is to develop a practical garden planning tool that helps users design their gardens, evaluate planting decisions and understand the long-term impact of their choices.
 We will use an Agile development approach, starting with user research and product design before moving into iterative development, testing and improvement.
-Our [Sprint Plan](https://github.com/STERILITZIA02/Group-Internship/wiki/Sprint-Plan)
 
 | Member | Role |
 | --- | --- |
-| Junan Yu | Project Manager |
-| Yingnan Li | ______________________________ |
-| Yi Zong | ______________________________ |
-| Shunxinzhu Li | ______________________________ |
-| Lingyu Meng | ______________________________ |
+| Junan Yu | Project Manager/Full-Stack Developer |
+| Yingnan Li | Frontend Developer / UI & UX Design |
+| Yi Zong | Backend Developer / API Integration |
+| Shunxinzhu Li | Cloud & Database Developer |
+| Lingyu Meng | Testing & Quality Assurance / Developer |
 
-Junan coordinates the work and tracks deadlines.
+* Junan is responsible for full-stack development, integrating different parts of the system, supporting other developers, and filling gaps where needed, while coordinating team progress.
+* Yingnan is responsible for frontend development, user interface design, and creating a smooth and user-friendly experience.
+* Yi is responsible for backend development, implementing core functionality, and integrating APIs and external services.
+* Shunxinzhu is responsible for designing and setting up the database, managing cloud infrastructure, and supporting application deployment.
+* Lingyu is responsible for user research, prototyping, usability testing, functional testing, and identifying areas for improvement.
 
-
-All five members will participate in software development, testing and project discussions. Depending on project needs, responsibilities and workload may change.
-We share responsibility for the quality of our product and all final deliverables.
+Depending on project needs, responsibilities and workload may change.
+All five members will participate in software development, testing and project discussions. We share responsibility for the quality of our product and all final deliverables.
 
 ## 2. Working time and attendance
 
@@ -53,7 +55,7 @@ The Project Manager will help coordinate task assignments if necessary, major wo
 
 ## 4. Communication
 
-Our team will mainly use face-to-face conversation and Microsoft Teams as the messaging channel. 
+Our team will mainly use face-to-face conversation during working hours and Microsoft Teams as the messaging channel. 
 
 Check the team channel on working days regularly and aim to acknowledge messages that are published within the day. For an urgent decision, say what is blocked and when an answer is needed. Contact the PM directly and arrange a meeting if necessary.
 
@@ -66,23 +68,23 @@ Keep shared work in the repository. Review code in pull requests, check the resu
 
 Task owners make routine implementation decisions. Discuss scope, deadlines and changes that affect someone else's work with the group. Hear the people involved. If agreement stalls, use a simple majority after all five members have had a chance to comment. The PM records the decision and updates or rearranges the plan.
 
-Raise a disagreement privately with the people involved and agree on a next step. The PM can facilitate, or another member if the PM is involved. Each member has one vote, and a decision requires at least three votes in favour. Ask the supervisor for help if the group cannot resolve it.
+When there is a disagreement, raise it with the whole team and agree on a next step. Each member has one vote, and a decision requires at least three votes in favour. Ask the supervisor for help if the group cannot resolve it.
 
 ## 7. Problems and crisis management
 
 **Absence or loss of contact.** After an unexplained absence or missed update, a teammate checks in privately that working day. Allow until the next working day for a reply. If two working days pass and shared work is affected, the PM or an available teammate contacts the supervisor. Contact staff sooner if a deadline needs an immediate decision. On return, agree on a manageable workload and temporary cover where needed.
 
-**Work running late.** Tell the group what remains. Agree on help, a smaller task or a new internal date. If the deadline is within two working days, discuss it that day where practical. The PM asks course staff about options when a submission is at risk.
+**Work running late.** Tell the group what remains. Agree on help, a smaller task or a new internal date. If the deadline is within two working days, discuss it that day where practical. The team must come up with a plan when a submission is at risk, such as working overtime under these special circumstances.
 
 **Uneven workload or repeated missed commitments.** Speak privately, agree on support or a smaller task and check back at the next meeting. If the problem persists and affects others, discuss it together and seek advice from our supervisor if needed.
 
-**Technical blocker.** Share the failure, what you tried and which task is held up. Pair up or switch to work that can continue. At the next check-in, choose a workaround or ask for help. Record who will act and when the team will check back.
+**Technical blocker.** Share the failure, what you tried and which task is held up. Pair up or switch to work that can continue. 
 
 <!-- pagebreak -->
 
 ## 8. Review and changes
 
-Review this agreement after its first working week and at the project midpoint. If this is not working, any member can suggest a change. We will record any changes and the date. All five members acknowledge any change to signed terms.
+Review this agreement after its first working week and at the project midpoint. If this is not working, any member can suggest a change. We will record any changes and the date. All five members acknowledge any change to the signed terms.
 
 ## 9. Agreement and signatures
 
