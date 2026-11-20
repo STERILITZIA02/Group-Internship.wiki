@@ -51,21 +51,20 @@ The Project Manager will help coordinate task assignments if necessary, major wo
 
 <!-- pagebreak -->
 
-## 4. Communication and records
+## 4. Communication
 
-Our team will mainly use face-to-face conversation and Microsoft Teams as the messaging channel. If there is an urgent decision,
+Our team will mainly use face-to-face conversation and Microsoft Teams as the messaging channel. 
 
-Check the team channel on working days and aim to acknowledge messages by the next working day. For an urgent decision, say what is blocked and when an answer is needed. Contact the PM directly if the message has not reached the people involved.
+Check the team channel on working days regularly and aim to acknowledge messages that are published within the day. For an urgent decision, say what is blocked and when an answer is needed. Contact the PM directly and arrange a meeting if necessary.
 
 Keep meeting actions and decisions with the relevant issue or Wiki entry. Each member adds their own work and reflection to the weekly statement.
-
-## 5. Collaboration and quality
+## 5. Collaboration and quality check
 
 Keep shared work in the repository. Review code in pull requests, check the result against the task and tell the next person what still needs doing. Credit each contributor and the sources or assistance used. Each member is responsible for recording their weekly progress, completed tasks and contributions. GitHub Issues, commits and pull requests will be used to help track individual contributions.
 
 ## 6. Decisions and disagreements
 
-Task owners make routine implementation decisions. Discuss scope, deadlines and changes that affect someone else's work with the group. Hear the people involved. If agreement stalls, use a simple majority after all five members have had a chance to comment. The PM records the decision and updates the plan.
+Task owners make routine implementation decisions. Discuss scope, deadlines and changes that affect someone else's work with the group. Hear the people involved. If agreement stalls, use a simple majority after all five members have had a chance to comment. The PM records the decision and updates or rearranges the plan.
 
 Raise a disagreement privately with the people involved and agree on a next step. The PM can facilitate, or another member if the PM is involved. Ask the supervisor for help if the group cannot resolve it.
 
@@ -83,7 +82,7 @@ Raise a disagreement privately with the people involved and agree on a next step
 
 ## 8. Review and changes
 
-Review this agreement after its first working week and at the project midpoint. Any member can suggest a change. Record the agreed wording and date. All five members acknowledge any change to signed terms.
+Review this agreement after its first working week and at the project midpoint. If this is not working, any member can suggest a change. We will record any changes and the date. All five members acknowledge any change to signed terms.
 
 ## 9. Agreement and signatures
 
@@ -96,9 +95,3 @@ By signing below, we confirm that we have read and discussed this agreement and 
 | Yi Zong | __________________________ | ______________ |
 | Shunxinzhu Li | __________________________ | ______________ |
 | Lingyu Meng | __________________________ | ______________ |
-
-## 10. Submission
-
-Email the signed PDF to **steffan.hooper@auckland.ac.nz** by **noon on Tuesday 24 November 2026, Auckland time**. Keep a copy of the signed PDF and sent email.
-
-Submitted by: ____________________
