@@ -53,7 +53,7 @@ The Project Manager will help coordinate task assignments if necessary, major wo
 
 ## 4. Communication and records
 
-Our team will mainly use face-to-face conversation and WeChat as the messaging channel. If there is an urgent decision,
+Our team will mainly use face-to-face conversation and Microsoft Teams as the messaging channel. If there is an urgent decision,
 
 Check the team channel on working days and aim to acknowledge messages by the next working day. For an urgent decision, say what is blocked and when an answer is needed. Contact the PM directly if the message has not reached the people involved.
 
