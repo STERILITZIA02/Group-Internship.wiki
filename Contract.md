@@ -33,13 +33,13 @@ This is our meeting schedule, including the estimated time and frequency for eac
 
 | Meeting | Frequency | Time / Duration | Purpose |
 | --- | --- | --- | --- |
-| Daily Stand-up | Every development day | 9:15 am, 10–15 min | Share progress, daily plans and blockers |
+| Daily Stand-up | Every development day | 10–15 min | Share progress, daily plans and blockers |
 | Sprint Planning | First Monday of each sprint | 45–60 min | Define sprint goals, estimate effort and allocate tasks |
 | Weekly Progress Review | Every Friday, unless we need do a Sprint Presentation | 30 min | Review progress, workload and upcoming tasks |
 | Sprint Presentation | Last Friday of each sprint | 30–60 min | Demonstrate completed work, reflect and identify improvements for the last two weeks |
 | Technical Discussion | As needed | Flexible | Discuss technical decisions and resolve blockers |
 
-If someone expects to be late or away, they need to let the group know as soon as possible and the reason why. Every meeting will be recorded in audio. A member who misses a meeting can catch up from the notes and recorded audio.
+Key decisions and action items will be recorded in meeting notes. Meetings may be audio-recorded when necessary, with the agreement of all participants. If someone expects to be late or away, they need to let the group know as soon as possible and the reason. And they can catch up through the meeting notes and relevant GitHub updates.
 
 ## 3. Task agreements and workload
 
@@ -66,7 +66,7 @@ Keep shared work in the repository. Review code in pull requests, check the resu
 
 Task owners make routine implementation decisions. Discuss scope, deadlines and changes that affect someone else's work with the group. Hear the people involved. If agreement stalls, use a simple majority after all five members have had a chance to comment. The PM records the decision and updates or rearranges the plan.
 
-Raise a disagreement privately with the people involved and agree on a next step. The PM can facilitate, or another member if the PM is involved. Ask the supervisor for help if the group cannot resolve it.
+Raise a disagreement privately with the people involved and agree on a next step. The PM can facilitate, or another member if the PM is involved. Each member has one vote, and a decision requires at least three votes in favour. Ask the supervisor for help if the group cannot resolve it.
 
 ## 7. Problems and crisis management
 
@@ -74,7 +74,7 @@ Raise a disagreement privately with the people involved and agree on a next step
 
 **Work running late.** Tell the group what remains. Agree on help, a smaller task or a new internal date. If the deadline is within two working days, discuss it that day where practical. The PM asks course staff about options when a submission is at risk.
 
-**Uneven workload or repeated missed commitments.** Speak privately, agree on support or a smaller task and check back at the next meeting. If the problem persists and affects others, discuss it together and seek staff advice if needed.
+**Uneven workload or repeated missed commitments.** Speak privately, agree on support or a smaller task and check back at the next meeting. If the problem persists and affects others, discuss it together and seek advice from our supervisor if needed.
 
 **Technical blocker.** Share the failure, what you tried and which task is held up. Pair up or switch to work that can continue. At the next check-in, choose a workaround or ask for help. Record who will act and when the team will check back.
 
