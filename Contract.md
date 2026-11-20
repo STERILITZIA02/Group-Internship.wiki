@@ -43,7 +43,11 @@ If someone expects to be late or away, they need to let the group know as soon a
 
 ## 3. Task agreements and workload
 
-In the GitHub Issue or shared task list, record the expected result, owner, target date and how the team will check the work. Add an estimate, reviewer or dependency where it helps. We divide work according to availability, skills and learning goals. Research, testing, writing, coordination and helping a teammate count alongside development.
+The Project Manager will help coordinate task assignments if necessary, major workload decisions will still be discussed by the team. In the GitHub Issue or shared task list, record the expected result, owner, target date and how the team will check the work. Add an estimate, reviewer or dependency where it helps. We divide work according to availability, skills and learning goals. Research, testing, writing, coordination and helping a teammate count alongside development.
+
+* Each member should work on their own branch.
+* Code must be reviewed before merging into the main branch.
+* Members should update their assigned GitHub Issues regularly.
 
 <!-- pagebreak -->
 
@@ -57,7 +61,7 @@ Keep meeting actions and decisions with the relevant issue or Wiki entry. Each m
 
 ## 5. Collaboration and quality
 
-Keep shared work in the repository. Review code in pull requests, check the result against the task and tell the next person what still needs doing. Credit each contributor and the sources or assistance used.
+Keep shared work in the repository. Review code in pull requests, check the result against the task and tell the next person what still needs doing. Credit each contributor and the sources or assistance used. Each member is responsible for recording their weekly progress, completed tasks and contributions. GitHub Issues, commits and pull requests will be used to help track individual contributions.
 
 ## 6. Decisions and disagreements
 
